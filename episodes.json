@@ -1,0 +1,149 @@
+[
+  {
+    "id": "1",
+    "number": "#1",
+    "category": "AI Tools",
+    "title": "Stop Wasting Hours Editing Reels",
+    "subtitle": "Automate 80% of rough edits (silence cuts, 9:16 resize, captions) with two free open-source tools.",
+    "youtube": "https://youtube.com/shorts/4oIBwFudVEg",
+    "date": "Jan 1, 2027",
+    "releaseAt": "2027-01-01T02:30:00Z",
+    "tags": ["ffmpeg", "whisper", "editing", "reels", "free"],
+    "commands": [
+      { "label": "Install Whisper AI (Python)", "code": "pip install openai-whisper" },
+      { "label": "Check FFmpeg", "code": "ffmpeg -version" }
+    ],
+    "links": [
+      { "label": "Download FFmpeg", "url": "https://ffmpeg.org/download.html" },
+      { "label": "OpenAI Whisper (GitHub)", "url": "https://github.com/openai/whisper" },
+      { "label": "Remotion (Code Motion Graphics)", "url": "https://www.remotion.dev/" }
+    ],
+    "notes": "Works completely free on your laptop — great for students and solo creators who want fast rough cuts before adding final polish."
+  },
+  {
+    "id": "2",
+    "number": "#2",
+    "category": "GitHub Repos",
+    "title": "Kill “AI Slop” Websites with Hallmark",
+    "subtitle": "One free MIT skill that scans your UI with sloplint and replaces generic purple cards with real design.",
+    "youtube": "https://youtube.com/shorts/y-3VDEfkBzE",
+    "date": "Jan 2, 2027",
+    "releaseAt": "2027-01-02T02:30:00Z",
+    "tags": ["hallmark", "github", "claude", "cursor", "sloplint", "ui"],
+    "commands": [
+      { "label": "Install Hallmark Globally", "code": "npx skills add nutlope/hallmark -g" }
+    ],
+    "links": [
+      { "label": "Nutlope/hallmark on GitHub", "url": "https://github.com/Nutlope/hallmark" }
+    ],
+    "notes": "Works with Claude Code, Cursor, Codex & OpenCode. Use /hallmark redesign to clean up existing sites without breaking logic."
+  },
+  {
+    "id": "3",
+    "number": "#3",
+    "category": "GitHub Repos",
+    "title": "₹1 Lakh Website vs Cheap AI Slop",
+    "subtitle": "Give Claude Code, Cursor & Codex real art direction, typography hierarchy, and Chrome layout audits.",
+    "youtube": "https://youtube.com/shorts/EafeaG_xVoA",
+    "date": "Jan 3, 2027",
+    "releaseAt": "2027-01-03T02:30:00Z",
+    "tags": ["taste-skill", "github", "design", "chrome", "frontend", "cursor"],
+    "commands": [
+      { "label": "Add taste-skill to Your Agent", "code": "npx skills add Leonxlnx/taste-skill" }
+    ],
+    "links": [
+      { "label": "Leonxlnx/taste-skill on GitHub", "url": "https://github.com/Leonxlnx/taste-skill" }
+    ],
+    "notes": "Adds the design-taste-frontend SKILL.md. Note: real Chrome/Edge visual check requires Node 22+."
+  },
+  {
+    "id": "4",
+    "number": "#4",
+    "category": "Indian Tech",
+    "title": "Why Indian AI Startups Lost Crores",
+    "subtitle": "Sarvam AI earned ₹45 Cr but lost ₹366 Cr. Neysa earned ₹56 Cr but lost ₹89 Cr. Where did the money go?",
+    "youtube": "https://youtube.com/shorts/TTjB3FO4M90",
+    "date": "Jan 4, 2027",
+    "releaseAt": "2027-01-04T02:30:00Z",
+    "tags": ["sarvam", "neysa", "india", "funding", "losses", "gpu", "nvidia"],
+    "commands": [],
+    "links": [
+      { "label": "IndiaAI Official Portal", "url": "https://indiaai.gov.in/" }
+    ],
+    "notes": "Verified FY26 filing highlights: Sarvam AI grew sales ~30x (₹1.5 Cr to ₹45 Cr) + ₹104 Cr IndiaAI grant, but spent ~₹340 Cr on GPU compute & servers. Neysa reported ₹56.6 Cr revenue with ₹88–89 Cr net loss (via The Hindu, Livemint & Inc42)."
+  },
+  {
+    "id": "5",
+    "number": "#5",
+    "category": "Indian Tech",
+    "title": "How Ola’s Krutrim Hit ₹300 Cr & Profit",
+    "subtitle": "Same foreign Nvidia GPUs, completely different strategy: pause chip design, rent Indian cloud servers.",
+    "youtube": "https://youtube.com/shorts/WDrI9ERkkP0",
+    "date": "Jan 5, 2027",
+    "releaseAt": "2027-01-05T02:30:00Z",
+    "tags": ["ola", "krutrim", "profit", "cloud", "nvidia", "business"],
+    "commands": [],
+    "links": [
+      { "label": "Krutrim Cloud", "url": "https://cloud.olakrutrim.com/" }
+    ],
+    "notes": "Part 2 of the Indian AI Money series. Instead of burning capital on custom chip design, Krutrim hosted foreign Nvidia GPUs in Indian servers and rented them to businesses (including Ola group companies), reaching ~₹300 Cr FY26 revenue with 10%+ net margin."
+  },
+  {
+    "id": "6",
+    "number": "#6",
+    "category": "Roadmaps",
+    "title": "2027 Future-Proof Tech Skills Roadmap",
+    "subtitle": "20 verified free resources across AI, Automations, Cloud & Cybersecurity — plus a 30-day action plan.",
+    "youtube": "",
+    "date": "Coming Soon",
+    "releaseAt": "2099-01-01T00:00:00Z",
+    "pdfUrl": "assets/2027-Tech-Skills-Roadmap-srisaii.pdf",
+    "pdfName": "2027-Tech-Skills-Roadmap-srisaii.pdf",
+    "tags": ["2027", "roadmap", "ai", "automations", "cloud", "cybersecurity", "skills", "free", "jobs"],
+    "commands": [],
+    "document": [
+      {
+        "section": "1 · AI & Generative AI",
+        "items": [
+          { "title": "DeepLearning.AI Short Courses", "desc": "Bite-sized free courses on LLMs, RAG, Agents & Prompting", "url": "https://www.deeplearning.ai/short-courses/" },
+          { "title": "Hugging Face Learn", "desc": "Open-source LLM, Transformers & AI Agents courses", "url": "https://huggingface.co/learn" },
+          { "title": "Microsoft GenAI for Beginners", "desc": "Free 21-lesson GitHub curriculum with code", "url": "https://github.com/microsoft/generative-ai-for-beginners" },
+          { "title": "Google AI Studio", "desc": "Free developer playground for Gemini API & prototyping", "url": "https://aistudio.google.com/" },
+          { "title": "fast.ai Practical Deep Learning", "desc": "Hands-on deep learning from zero", "url": "https://course.fast.ai/" }
+        ]
+      },
+      {
+        "section": "2 · Automations & AI Workflows",
+        "items": [
+          { "title": "n8n Docs & Free Self-Host", "desc": "Visual AI agent & workflow automation (open-source)", "url": "https://docs.n8n.io/" },
+          { "title": "n8n Free Courses", "desc": "Beginner to advanced workflow building", "url": "https://docs.n8n.io/courses/" },
+          { "title": "Make Academy", "desc": "No-code automations across apps & APIs", "url": "https://academy.make.com/" },
+          { "title": "Zapier Learn", "desc": "Quick fundamentals for business task automation", "url": "https://learn.zapier.com/" },
+          { "title": "Anthropic Prompt Guide", "desc": "Real-world prompting patterns for reliable AI outputs", "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview" }
+        ]
+      },
+      {
+        "section": "3 · Cloud Computing (AWS · Azure · GCP)",
+        "items": [
+          { "title": "Microsoft Learn", "desc": "100% free interactive labs for Azure & AI", "url": "https://learn.microsoft.com/en-us/training/" },
+          { "title": "AWS Skill Builder (Free)", "desc": "Official AWS Cloud Practitioner & serverless basics", "url": "https://skillbuilder.aws/" },
+          { "title": "Google Cloud Skills Boost", "desc": "Free Google Cloud intro labs & badges", "url": "https://www.cloudskillsboost.google/" },
+          { "title": "roadmap.sh — DevOps & Cloud", "desc": "Visual step-by-step checklist of what to learn next", "url": "https://roadmap.sh/devops" },
+          { "title": "Docker Get Started", "desc": "Hands-on container basics (essential for cloud)", "url": "https://docs.docker.com/get-started/" }
+        ]
+      },
+      {
+        "section": "4 · Cybersecurity",
+        "items": [
+          { "title": "PortSwigger Web Academy", "desc": "100% free industry-gold web hacking labs", "url": "https://portswigger.net/web-security" },
+          { "title": "TryHackMe (Free Paths)", "desc": "Guided browser-based labs, zero setup", "url": "https://tryhackme.com/" },
+          { "title": "Cisco Skills for All", "desc": "Free Cybersecurity & Networking certificates", "url": "https://skillsforall.com/" },
+          { "title": "OverTheWire: Bandit", "desc": "Terminal game teaching Linux security fundamentals", "url": "https://overthewire.org/wargames/bandit/" },
+          { "title": "roadmap.sh — Cybersecurity", "desc": "Visual roadmap from basics to SOC & Pentesting", "url": "https://roadmap.sh/cyber-security" }
+        ]
+      }
+    ],
+    "links": [],
+    "notes": "30-Day Plan: Week 1 pick ONE track only. Week 2 build 2 guided tutorials. Week 3 ship 1 original project solving a real problem. Week 4 post a 60s demo + GitHub link on LinkedIn & apply!"
+  }
+]

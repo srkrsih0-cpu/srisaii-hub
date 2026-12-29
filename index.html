@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>srisaii Resource Hub — Search Any Reel by Number</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Playfair+Display:ital,wght@1,700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="grid-bg" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/hd_logo.jpg" alt="HD logo" class="brand-logo" />
+        <div>
+          <span class="brand-handle">@srisaii_</span>
+          <span class="brand-sub">Telugu AI · Tech · Builder Hub</span>
+        </div>
+      </div>
+      <nav class="social-links">
+        <a href="https://www.instagram.com/srisaii_" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.youtube.com/@HanushDirsipomu" target="_blank" rel="noopener" class="btn-dark">YouTube</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="eyebrow">● SEARCH ANY REEL · INSTANT LINKS</div>
+        <h1>
+          Every tool, command &amp; link —
+          <span class="italic">by reel number.</span>
+        </h1>
+        <p class="hero-copy">
+          Saw a reel? Type its number like <code>1</code>, <code>3</code>, or
+          <code>6</code> (or a topic like <code>taste-skill</code> or
+          <code>cloud</code>) to grab the exact free resources.
+        </p>
+
+        <div class="search-wrap">
+          <span class="search-prefix">#</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search reel number (1–6) or keyword..."
+            autocomplete="off"
+          />
+          <button id="clearBtn" class="clear-btn" hidden>Clear</button>
+        </div>
+
+        <div id="filters" class="filters" role="tablist" aria-label="Categories">
+          <button class="pill active" data-cat="All">All</button>
+          <button class="pill" data-cat="GitHub Repos">GitHub Repos</button>
+          <button class="pill" data-cat="AI Tools">AI Tools</button>
+          <button class="pill" data-cat="Indian Tech">Indian Tech</button>
+          <button class="pill" data-cat="Roadmaps">Roadmaps</button>
+        </div>
+      </section>
+
+      <section class="results-meta">
+        <span id="countLabel">Showing 6 reels</span>
+      </section>
+
+      <section id="grid" class="grid" aria-live="polite"></section>
+    </main>
+
+    <!-- Episode Detail Modal -->
+    <div id="modalBackdrop" class="modal-backdrop" hidden>
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-head">
+          <span id="modalNum" class="num-badge"></span>
+          <button id="modalClose" class="close-btn" aria-label="Close">✕</button>
+        </div>
+        <h2 id="modalTitle"></h2>
+        <p id="modalSub" class="modal-sub"></p>
+        <p id="modalNotes" class="modal-notes"></p>
+
+        <div id="modalCommands" class="modal-section"></div>
+        <div id="modalLinks" class="modal-section"></div>
+
+        <div id="modalFooter" class="modal-footer"></div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <span>Built for <strong>@srisaii_</strong> · Hanush Dirsipomu</span>
+      <span class="mono">FREE RESOURCES · NO SIGNUP REQUIRED</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
